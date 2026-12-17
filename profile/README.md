@@ -30,6 +30,7 @@ Our mark, **ɛ∞ɜ**, is that 3003.
 - **[Lasm](https://github.com/Millillion/lasm)**: Lean 4 compiled ahead of time to WebAssembly.
 - **[ProofScript](https://github.com/Millillion/proofscript)**: TypeScript with dependent types and formal verification.
 - **[WasMetal](https://github.com/Millillion/wasmetal)**: a WebAssembly CPU, a bare metal physical implementation of WebAssembly.
+- **[Math](https://github.com/Millillion/math)**: new mathematics found and proved by AI, every proof machine-checked in Lean. First result: a new supercongruence theorem settling open OEIS conjectures.
 
 ### Support Millillion
 If this work is useful to you or you want to see it succeed, I'd appreciate your sponsorship: [github.com/sponsors/lastmjs](https://github.com/sponsors/lastmjs). It supports me and the work on all of the Millillion projects. My first goal is $250 a month, enough for one dedicated Claude Code account for Lasm. You can also help by starring the repos, trying the projects, and reporting what breaks.
